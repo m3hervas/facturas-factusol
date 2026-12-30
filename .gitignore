@@ -1,0 +1,15 @@
+# Entorno y compilación
+.venv/
+__pycache__/
+build/
+dist/
+*.zip
+
+# Datos de la empresa: nunca se suben
+Datos/
+Facturas/
+Para importar/
+*.pdf
+*.xls
+*.xlsx
+*.ods
