@@ -6,9 +6,15 @@ dist/
 *.zip
 
 # Datos de la empresa: nunca se suben
+# (Facturas/ no se ignora entera: en Windows es la misma carpeta que el código)
 Datos/
-Facturas/
+Pendientes/
+Procesadas/
 Para importar/
+*.json
+*.csv
+*.png
+*.jpg
 *.pdf
 *.xls
 *.xlsx
