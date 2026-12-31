@@ -1,0 +1,70 @@
+﻿FACTURAS DE COMPRA -> FACTUSOL (prototipo)
+
+INSTALAR EN OTRO PC
+1. Copia el ZIP al otro PC (Windows de 64 bits), haz clic derecho > Extraer todo.
+   No lo pongas en "Archivos de programa": necesita guardar datos en su carpeta.
+2. Abre FacturasFactusol.exe. Windows puede avisar de que el editor es
+   desconocido, porque el programa no está firmado.
+
+LA PRIMERA VEZ
+1. Más > Ajustes: pon el NIF de tu empresa y el orden de tipos de IVA
+   tal como están en FactuSOL. Mira que no uses ya números desde el 900001.
+2. Más > Importar listado de proveedores (el PDF de FactuSOL o un Excel).
+3. Más > Importar listado de artículos (Excel de FactuSOL).
+   Repítelo cuando des de alta proveedores o artículos nuevos.
+
+SERIES
+La serie se pone sola según el tipo de factura, sea quien sea el proveedor:
+  1 Nacional                      2 Inversión del sujeto pasivo
+  3 Intracomunitaria              4 Importación
+- Si el tipo detectado está mal, cámbialo en "Corregir datos" y cambiará la serie.
+- Ahí también puedes forzar una serie en una sola factura.
+- Si algún día cambian los números: Más > Ajustes.
+
+ACTUALIZAR DESDE UNA VERSIÓN ANTERIOR
+Cierra el programa y copia encima FacturasFactusol.exe y la carpeta _internal.
+No borres "Datos", "Facturas" ni "Para importar".
+
+CADA DÍA
+1. "Añadir PDF", o guarda los PDF en Facturas\Pendientes y pulsa "Actualizar".
+2. Rojo = no se puede aprobar. Amarillo = compruébala. Lee los mensajes de abajo.
+   - Proveedor desconocido: botón "Proveedor".
+   - Artículos registrados con el mismo código: se reconocen solos.
+   - No registrados (equipos con número de serie): entran sin artículo, solo con la
+     descripción, y NO suman stock. Sale un aviso amarillo.
+   - Pilas, cintas... que el proveedor llama de otra forma: doble clic en la línea y
+     elige el tuyo. Lo recordará para la próxima vez.
+3. "Aprobar / quitar" en cada factura correcta. "GENERAR FICHEROS" crea una
+   carpeta en "Para importar" con todas las aprobadas.
+
+IMPORTAR EN FACTUSOL
+1. Haz una copia de seguridad.
+2. Utilidades > Importaciones > Ficheros .XLSX / .XLS. Necesita Excel, y cerrado.
+   El botón .ODS solo sirve si tienes OpenOffice instalado.
+3. Ubicación: la carpeta de la tanda. Fila inicial: 1.
+4. En Compras, marca solo Facturas recibidas: carga también las líneas. NO marques "Chequeo de registros
+   duplicados": sustituiría facturas que tengan el mismo número.
+5. "Comprobar ficheros" y después "Aceptar".
+6. Cierra y vuelve a abrir la lista de facturas recibidas para verlas.
+
+PRIMERA PRUEBA: SIEMPRE EN UNA EMPRESA FICTICIA
+Usa los PDF de la carpeta Ejemplos y comprueba en FactuSOL:
+  [ ] proveedor, fecha, número, bases, IVA y total
+  [ ] que las líneas aparecen y que el STOCK sube una sola vez
+  [ ] que el precio de coste del artículo es el que esperas
+  [ ] cada tipo especial: intracomunitaria, importación, ISP, retención
+En FactuSOL 2026 ya entra la cabecera. Falta confirmar las líneas y el stock.
+
+LO QUE NO HACE
+- Exentas, no sujetas o con suplidos: dan error a propósito. Regístralas a mano.
+- PDF escaneados, recargo de equivalencia y descuentos generales de factura.
+- Precios con más de 2 decimales: se redondean, porque FactuSOL admite 2.
+- La ISP está bloqueada hasta poner su clave en Ajustes. En CONTASOL es la 9;
+  confírmala con DELSOL para FactuSOL.
+- No decide la fiscalidad: valida los tipos especiales con tu asesoría.
+
+COPIAS Y ERRORES
+- Guarda copia de toda esta carpeta. "Datos" contiene lo aprendido y el historial.
+- Úsalo en un solo PC para no repetir números.
+- Más > Deshacer la última tanda devuelve los PDF a Pendientes. No borra nada en
+  FactuSOL: si ya la importaste, bórrala también allí.
