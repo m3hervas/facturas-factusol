@@ -13,7 +13,7 @@ La serie depende del tipo de operación: 1 nacional, 2 inversión del sujeto pas
 
 ## Estado
 
-Prototipo. La estructura de los ficheros sigue la guía de importación de FactuSOL de 2024. **La importación en FactuSOL 2026 todavía no está validada**, así que debe probarse primero en una empresa ficticia.
+Prototipo. La estructura de los ficheros sigue la guía general de importación de FactuSOL. **La importación en FactuSOL 2026 solo está validada en parte** (entra la cabecera), así que debe probarse primero en una empresa ficticia.
 
 No admite PDF escaneados, facturas exentas o no sujetas, ni recargo de equivalencia.
 
